@@ -5,7 +5,7 @@
 
 **Group Members' Names:** Manahil Noor, Mehak Rani, Areesha Naseem, Hudaibia Zainab
 
-Tools Used: Microsoft Word: Preparation of the business proposal and documentation. 
+**Tools Used:** Microsoft Word: Preparation of the business proposal and documentation. 
 Microsoft Excel: Data organization, calculations, and financial records.
 Microsoft PowerPoint: Presentation of the business project.
 Microsoft Access: Database creation and management.
